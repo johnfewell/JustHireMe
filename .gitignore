@@ -110,3 +110,7 @@ backend/tests/graph.kuzu
 
 # Local pytest basetemp fallback (used when %TEMP%/pytest-of-<user> is broken)
 backend/.pytest-basetemp/
+
+# Beads / Dolt files (added by bd init)
+.dolt/
+.beads-credential-key
